@@ -99,14 +99,14 @@ Tranlated in Chinese:
 | OrangePi RV2           | 2GB RAM | 3 | 5 |  |
 | SiFive Unmatched | SiFive Freedom U740 SoC | 0 | 4 | https://www.sifive.com/boards/hifive-unmatched |
 | SiFive P550 Board | 16GB | 0 | 4 |  |
-| SpacemiT MUSEBook | 16GB 内存, 256GB ssd | 0 | 1 |
+| SpacemiT MUSEBook | 16GB 内存, 256GB ssd | 0 | 1 | |
 
 ## 杭州漂流基地（苦芽科技）
 
 | Board Name            | Detailed Configs (Mem, eMMC, WIFI)        | Available Num | Total | Extra Info |
 | :-------------------- | :---------------------------------------- | ---------------: | --------: | :--------- |
 | LicheePi 4A           | 16GB Memory + 128GB eMMC | 1 | 17 |  |
-| LicheePi 4A 8GB       | 8GB + 32GB | 1 | 1 |
+| LicheePi 4A 8GB       | 8GB + 32GB | 1 | 1 | |
 | Milk-V Duo S | Sophgo SG2000 SoC | 0 | 1 | |
 | Milk-V Duo S WIFI | Sophgo SG2000 SoC w/ wifi | 0 | 1 | |
 | Milk-V Duo | Sophgo CV180B SoC | 1 | 2 | |

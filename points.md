@@ -159,7 +159,7 @@ Tranlated in Chinese:
 | yaozihong | yaozihong | -1250 | student |
 | jiuyewxy | jiuyewxy | -85 | Researcher, Robotics |
 | Glavo | Glavo | 450 | Developer of PLCT |
-| intrigued | wadigzxc | -1250 | student | student |
+| intrigued | wadigzxc | -1250 | student |
 | sisungo | sisungo | 0 | student |
 | Iris Shi | el-ev | -1100 | for PLCT Intern, BJ18 |
 | xianliang | jia102823 | -1250 | student |
@@ -196,7 +196,7 @@ Tranlated in Chinese:
 | 甜甜 | hthsp | -1250 | RISC-V enthusiast |
 | roolrz | roolrz | 0 | System Software Developer in IC/Automative |
 | ma-xiaodong | ma-xiaodong | -1250 | SN0185 |
-| zhongcheng | zc794 | -1250 | |  
+| zhongcheng | zc794 | -1250 | |
 | samer | remukisama | -227 |student & K183 |
 | usualtree | usualtreee | -227 | 甲辰计划 K183 实习生，申请 K230 用于 RT-Thread 开发和测试 |
 | RAB123QQ | RAB123QQ | -1250 | 甲辰计划实习生，申请荔枝派 4A (16GB+128GB) |

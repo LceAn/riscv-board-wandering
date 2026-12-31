@@ -24,7 +24,7 @@ Tracking Dashboard for RISC-V Board Applications.
 | 0017 | liqi | | 1 | "LicheePi 4A	16GB Memory + 128GB eMMC" | Cancelled | |
 | 0018 | lizaifang | | | - | Duplicate. | `SN0019` |
 | 0019 | lizaifang | 1 | | BananaPi BPI-F3， 4G RAM，16G eMMC | Received (Nanjing dockbase) | |
-| 0020 | mengzhuo | 1 | | [details](#SN0020) | Received (Nanjing dockbase) | |
+| 0020 | mengzhuo | 1 | | [details](#sn0020) | Received (Nanjing dockbase) | |
 | 0021 | SeasonMay | | 1 | LicheePi 4A 16GB Memory + 128GB eMMC | Delivered. | |
 | 0022 | ztjjj9 | | 1 | LicheePi 4A 16GB Memory + 128GB eMMC | Delivered. | ztjjj9 |
 | 0023 | mikice233 | | 1 | LicheePi 4A | Delivered. | milkice233 |
@@ -43,39 +43,39 @@ Tracking Dashboard for RISC-V Board Applications.
 | 0036 | YunxiangLuo | | 1 | Milk-V Duo S 和 Duo 256M | Delivered. | 用于 Duo 系列测试和 SDK 开发 |
 | 0037 | yjmstr | | 1 | LicheePi 4A | Delivered. | 用于 J137 Win-CE 项目测试需要 |
 | 0038 | lcean | | 1 | LicheePi 4A 16GB Memory + 128GB eMMC | Delivered. | RISC-V enthusiast |
-| 0039 | xeonds | | 1 | licheepi 4A 或者只要能 run linux 的型号都可以（ | Delivered. | [details](#SN0039) |
-| 0040 | panglars | | 1 | LicheePi 4A 16GB Memory + 128GB eMMC | Delivered. | [details](#SN0040) |
-| 0041 | RealFYang | | 1 | BFI-F3 (16GB RAM + 128GBеMMC) | Delivered. | [details](#SN0041) |
+| 0039 | xeonds | | 1 | licheepi 4A 或者只要能 run linux 的型号都可以（ | Delivered. | [details](#sn0039) |
+| 0040 | panglars | | 1 | LicheePi 4A 16GB Memory + 128GB eMMC | Delivered. | [details](#sn0040) |
+| 0041 | RealFYang | | 1 | BFI-F3 (16GB RAM + 128GBеMMC) | Delivered. | [details](#sn0041) |
 | 0042 | sunmin89 | | 1 | k230/k230d 嘉楠 | Delivered. | 开发调试 |
 | 0043 | zhgggg | | 1 | LicheePi 4A 16GB Memory + 128GB eMMC | Duplicate. | see `SN0047` |
-| 0044 | 燕十三 | | 1 | "BPI-F3, 4G RAM, 16G eMMC" | Delivered. | [details](#SN0044) |
-| 0045 | apricity1212 | | 1 | Sipeed LicheePi Console | Waiting. | [details](#SN0045) |
+| 0044 | 燕十三 | | 1 | "BPI-F3, 4G RAM, 16G eMMC" | Delivered. | [details](#sn0044) |
+| 0045 | apricity1212 | | 1 | Sipeed LicheePi Console | Waiting. | [details](#sn0045) |
 | 0046 | LizzyLoong | | 1 | 荔枝派4a16+128 | Delivered. | 实习使用,替换手头的版本 |
-| 0047 | zhgggg| | 1| LicheePi 4A| Delivered.| [details](#SN0047) |
+| 0047 | zhgggg| | 1| LicheePi 4A| Delivered.| [details](#sn0047) |
 | 0048 | WwWangGuan| | 1| Milk-V Mars (4G)| Cancelled| 尝试在riscv上开发RT Smart |
 | 0049 | WwWangGuan| | 1| LicheePi 4A| Delivered.| RTsmart开发 |
-| 0050 | Gekyume777| | 1| Milk-V Mars (4G)| Duplicate.| SN0055 [details](#SN0050) |
-| 0051 | wold9168| | 1| 内存4GiB及以上 | Delivered.| [details](#SN0051) |
-| 0052 | ustcljh| | 1| bpif3| Delivered.| [details](#SN0052) |
+| 0050 | Gekyume777| | 1| Milk-V Mars (4G)| Duplicate.| SN0055 [details](#sn0050) |
+| 0051 | wold9168| | 1| 内存4GiB及以上 | Delivered.| [details](#sn0051) |
+| 0052 | ustcljh| | 1| bpif3| Delivered.| [details](#sn0052) |
 | 0053 | stydxm | | 1 | LicheePi 4A 16GB RAM + 128GB eMMC | Delivered. | ruyisdk 支持矩阵 |
 | 0054 | kagura114 | | 1 | LicheePi 4A | Delivered. | PLCT RevyOS小队测试实习生 实习用 |
 | 0055 | Gekyume777 | | 1 | Licheepi 4A 8G/16G | Delivered. | Support-matrix测试用 |
-| 0056 | acyanbird | | 1 | "LicheePi 4A 16GB RAM + 128GB eMMC" | Delivered. | [details](#SN0056) |
+| 0056 | acyanbird | | 1 | "LicheePi 4A 16GB RAM + 128GB eMMC" | Delivered. | [details](#sn0056) |
 | 0057 | unicornx | | 1 | "Milk-V Duo S" | Delivered. | 开发 RT-Thread |
 | 0058 | Alphagocc | | 1 | "LicheePi 4A 16GB RAM + 128GB eMMC" | Delivered. | 想要为 Deepin RISC-V 做一些贡献 |
-| 0059 | SongYuSheng1216 | | 1 | LicheePi 4A 16GB + 显示屏 13.3 寸 | Delivered LPi4A only. | [details](#SN0059) |
-| 0060 | Zpp027 | | 1 | "LicheePi 4A 16GB Memory + 128GB eMMC 13.3 显示屏 " | Delivered LPi4A only. | [details](#SN0060) |
-| 0061 | KamijoToma | | 1 | Lichee Pi 4A，16GB版本最好， 8G也可以| Delivered. | [details](#SN0061) |
-| 0062 | Me3ue | | 1 | LicheePi 4A  16GB RAM + 128GB eMMC| Delivered. | [details](#SN0062) |
-| 0063 | victorzhangai | | 1 | LicheePi 4A 16GB + 128GB eMMC| Delivered.| [details](#SN0063) |
+| 0059 | SongYuSheng1216 | | 1 | LicheePi 4A 16GB + 显示屏 13.3 寸 | Delivered LPi4A only. | [details](#sn0059) |
+| 0060 | Zpp027 | | 1 | "LicheePi 4A 16GB Memory + 128GB eMMC 13.3 显示屏 " | Delivered LPi4A only. | [details](#sn0060) |
+| 0061 | KamijoToma | | 1 | Lichee Pi 4A，16GB版本最好， 8G也可以| Delivered. | [details](#sn0061) |
+| 0062 | Me3ue | | 1 | LicheePi 4A  16GB RAM + 128GB eMMC| Delivered. | [details](#sn0062) |
+| 0063 | victorzhangai | | 1 | LicheePi 4A 16GB + 128GB eMMC| Delivered.| [details](#sn0063) |
 | 0064 | - | | 1 | "BananaPi F3 4GB RAM + 16GM eMMC"| Duplicate. | SN0069 |
 | 0065 | izhouliren| 1 | | "赛昉 VisionFive 2" | Received. | 捐赠 |
 | 0066 | - | | 1 | "LicheePi 4A 16GB 希望能够有外壳"| Duplicate. | SN0068 |
-| 0067 | lhpqaq | | 1 | "LicheePi 4A 16GB RAM + 128GB eMMC" | Delivered.| [details](#SN0067) |
-| 0068 | WhereIsYuuka | | 1 | "LicheePi 4A 16GB RAM 希望能够有外壳"| Delivered. 没有外壳 | [details](#SN0068) |
-| 0069 | NanQin555 | | 1 | LicheePi 3A 16GB RAM + 32GB eMMC| Delivered.| [details](#SN0069) |
-| 0070 | TraceRecursion | | 1 | LicheePi 4A | Delivered. | [details](#SN0070) |
-| 0071 | superbugintime | | 1 | 01 studio 或者 庐山派K230-CanMV开发板 | Delivered. | [details](#SN0071) |
+| 0067 | lhpqaq | | 1 | "LicheePi 4A 16GB RAM + 128GB eMMC" | Delivered.| [details](#sn0067) |
+| 0068 | WhereIsYuuka | | 1 | "LicheePi 4A 16GB RAM 希望能够有外壳"| Delivered. 没有外壳 | [details](#sn0068) |
+| 0069 | NanQin555 | | 1 | LicheePi 3A 16GB RAM + 32GB eMMC| Delivered.| [details](#sn0069) |
+| 0070 | TraceRecursion | | 1 | LicheePi 4A | Delivered. | [details](#sn0070) |
+| 0071 | superbugintime | | 1 | 01 studio 或者 庐山派K230-CanMV开发板 | Delivered. | [details](#sn0071) |
 | 0073 | prcups | 1 | | VisionFive2，4G内存，无emmc和wifi，带亚克力外壳、风扇、散热片 | Cancelled. | 捐赠 |
 | 0074 | lIlIlxy | | 1 | Lichee Pi 4A 16+128 | Delivered. | J140实习申请荔枝派4a |
 | 0075 | leosibogod | | 1 | Milk-V Duo 系列SG2002 （双核 256M）/ 勘智K230 | Cancelled. | PLCT实习+社区项目 |
@@ -84,11 +84,11 @@ Tracking Dashboard for RISC-V Board Applications.
 | 0078 | prcups | | 1 | LicheePi 4A 16GB Memory + 128GB eMMC | Delivered. | 参与实习项目J128 |
 | 0079 | rurumuri | | 1 | LicheePi 4A 16GB Memory + 128GB eMMC | Delivered. | PLCT J140 岗位需要，在 RISC-V 平台测试 box64 |
 | 0080 | FIFCC | | 1 | "CanMV K230 Suite w/ 13.3 TFT/LCD" | Delivered. | 用于验证和编写ruyisdk的相关文档 |
-| 0081 | FIFCC | | 1 | "Duo 256 + Duo S" | Delivered. | [details](#SN0081) |
+| 0081 | FIFCC | | 1 | "Duo 256 + Duo S" | Delivered. | [details](#sn0081) |
 | 0082 | izhouliren | 1 | | 荔枝派 Console 4A,配置不详 | Received. (Nanjing Base) | 捐赠 |
-| 0083 | AlenWoo | | 1 | LicheePi 4A 16GB RAM + 128GB eMMC | Delivered. | [details](#SN0083) |
+| 0083 | AlenWoo | | 1 | LicheePi 4A 16GB RAM + 128GB eMMC | Delivered. | [details](#sn0083) |
 | 0084 | MahnoKropotkinvich | | 1 | LicheePi 4A | Delivered. | 进行RISC-V Linux开发 |
-| 0085 | Tenktau | | 1 | LicheePi 4A | Delivered. | [details](#SN0085) |
+| 0085 | Tenktau | | 1 | LicheePi 4A | Delivered. | [details](#sn0085) |
 | 0086 | stc15f104w | | 1 | lichee4a | Delivered. | j129学员学习rvv linux |
 | 0087 | - | | 1 | LicheePi 4A 16GB Memory + 128GB eMMC | Duplicate. | SN0084 完成J133 Intern的开发任务 |
 | 0088 | dapengu1 | | 1 | LicheePi 4A 16GB RAM + 128GB eMMC | Delivered. | 学习在RISCV开发板上面运行Linux，进行Linux应用和驱动开发 |
@@ -100,43 +100,43 @@ Tracking Dashboard for RISC-V Board Applications.
 | 0094 | SongYuSheng1216 | 1 | | "LicheePi 4A 16GB Memory + 128GB eMMC 电源适配器，debugger调试器工具" | Received (Hangzhou). | 捐赠 |
 | 0095 | 6eanut | | 1 | LicheePi 4A 16GB RAM + 128GB eMMC | Delivered. | 想启动RISC-V Linux，并且从源码编译一些开源软件，比如tensorflow等。 |
 | 0096 | - | | 1 | LicheePi 4A 16GB RAM + 128GB eMMC | Duplicate. | SN0095 |
-| 0097 | Pairman | | 1 | Lichee Pi 4A 16GB+128GB | Delivered. | [details](#SN0097) |
+| 0097 | Pairman | | 1 | Lichee Pi 4A 16GB+128GB | Delivered. | [details](#sn0097) |
 | 0098 | aki-mio | | 1 | Lichee Pi 4A | Delivered. | 用来学习相关知识，用来熟悉risc-v，为之后的实习做准备 |
 | 0099 | lxr2010 | | 1 | "MilkV Duo256 或 MilkV DuoS" | Delivered. | 参加risc-v软件优化移植赛 |
-| 0100 | discodyer | | 1 | "LicheePi 4A  16GB RAM + 128GB eMMC" | Delivered. | [details](#SN0100) |
+| 0100 | discodyer | | 1 | "LicheePi 4A  16GB RAM + 128GB eMMC" | Delivered. | [details](#sn0100) |
 | 0101 | tekkamanninja | | 1 | OrangePi RV2 2GB | Delivered. x2 | Fedora Image 移植与测试 |
-| 0102 | sycamoremoon | | 1 | 多核SoC，没有其他特别要求。最好是体积小一点 | Delivered. | [details](#SN0102) |
-| 0103 | ngc7331 | | 1 | "LicheePi 4A 16GB Memory + 128GB" | Delivered. | [details](#SN0103) |
-| 0104 | libiunc | | 1 | "LicheePi 4A 低配就好 op只需要母版的网口和USB3.0能正常用就行" | Delivered. | [details](#SN0104) |
+| 0102 | sycamoremoon | | 1 | 多核SoC，没有其他特别要求。最好是体积小一点 | Delivered. | [details](#sn0102) |
+| 0103 | ngc7331 | | 1 | "LicheePi 4A 16GB Memory + 128GB" | Delivered. | [details](#sn0103) |
+| 0104 | libiunc | | 1 | "LicheePi 4A 低配就好 op只需要母版的网口和USB3.0能正常用就行" | Delivered. | [details](#sn0104) |
 | 0105 | SmallCoral | | 1 | LicheePi 4A | Delivered. | 学习与开发 |
-| 0106 | Tunglies | | 1 | Milk-V Mars (4G) | Waiting. | [details](#SN0106) |
+| 0106 | Tunglies | | 1 | Milk-V Mars (4G) | Waiting. | [details](#sn0106) |
 | 0107 | - | | 1 | LicheePi 4A（16GB Memory + 128GB eMMC） | Duplicate. | SN0105 |
-| 0108 | saicogn | | 1 | LicheePi 4A (16GB Memory + 128GB eMMC) | Delivered. | [details](#SN0108) |
+| 0108 | saicogn | | 1 | LicheePi 4A (16GB Memory + 128GB eMMC) | Delivered. | [details](#sn0108) |
 | 0109 | LYOfficial | | 1 | "LicheePi 4A 16GB Memory + 128GB eMMC 及电源线" | Delivered. | 搭建小型移动Linux服务器 |
 | 0110 | Near-Jungnune | | 1 | "Board Name：Milk-V Duo S Configs：w/ wifi/BT, 8GB emmc" | Delivered. | 学习RISC-V相关课程 |
 | 0111 | Chrithon | | 1 | Milk-V Megrez 16GB | Waiting. | 用于Dify部署实验 |
 | 0112 | peeweep | | 1 | 希望认领一块 LicheePi 4A， 16GB RAM + 128GB eMMC | Delivered. | 用于在实体机上测试一些OERV 相关的项目 |
 | 0113 | Jerry1962325 | | 1 | CanMV K230 如能带有触摸屏就更好了 | Delivered. | 想要试试最新的K230 |
-| 0114 | MNstar | | 1 | Lichee Pi 4A | Delivered. | [details](#SN0114) |
+| 0114 | MNstar | | 1 | Lichee Pi 4A | Delivered. | [details](#sn0114) |
 | 0115 | ustcljh | | 1 | Lichee Pi 3A * 4 | Delivered. | 扩充现有的计算集群到16+32核心 |
 | 0116 | LeeJc02 | | 1 | Lichee Pi 4A 16g | Delivered. | 学习并参与J143开源实习生项目 |
 | 0117 | wold9168 | 1 | | 荔枝派4A 16G。在原有的基础上加了一个外壳 | Received @ Hangzhou | 捐赠 |
 | 0118 | Integral-Tech | 1 | | Lichee Pi 4A 16G RAM + 128G eMMC | Received @ Hangzhou. | 捐赠 |
 | 0119 | cy58266 | | 1 | LicheePi4A | Delivered. | 学习[RISC-V相关课程](https://www.bilibili.com/video/BV1Q5411w7z5/) |
 | 0120 | yan259128 | | 1 | LicheePi 4A 16GB Memory + 128GB eMMC | Delivered. | |
-| 0121 | rendeyuli | | 1 | [details](#SN0121) | Waiting. | [details](#SN0121) |
+| 0121 | rendeyuli | | 1 | [details](#sn0121) | Waiting. | [details](#sn0121) |
 | 0122 | fatefally | | 1 | LicheePi4a 16+128 | Delivered. | 学习 |
 | 0123 | ShanShuiXiLiu | 1 | | 型号orangepi rv2。内存8g。配件电源。 | Received @ Hangzhou. | 捐赠。 |
 | 0124 | prcups | 1 | | licheepi 4a 16+256G 带包装盒 充电器 | Received. | 捐赠 |
-| 0125 | Youwenqwq | | 1 | LicheePi 4A 16GB RAM + 128GB eMMC | Delivered. | [details](#SN0125) |
-| 0126 | liumeteor11 | | 1 | [details](#SN0126) | Delivered. | 想要启动一下RISC-V Linux，尝试部署本地大模型 |
+| 0125 | Youwenqwq | | 1 | LicheePi 4A 16GB RAM + 128GB eMMC | Delivered. | [details](#sn0125) |
+| 0126 | liumeteor11 | | 1 | [details](#sn0126) | Delivered. | 想要启动一下RISC-V Linux，尝试部署本地大模型 |
 | 0127 | lengmuzhaxi | | 1 | 荔枝派4a | Delivered. | 移植软件到RISC-V上 |
-| 0128 | undefined-moe | | 1 | [details](#SN0128) | Delivered. | [details](#SN0128) |
-| 0129 | undefined-moe | | 1 | [details](#SN0128) | Duplicate. | [details](#SN0128) |
+| 0128 | undefined-moe | | 1 | [details](#sn0128) | Delivered. | [details](#sn0128) |
+| 0129 | undefined-moe | | 1 | [details](#sn0128) | Duplicate. | [details](#sn0128) |
 | 0130 | hipboy | | 1 | "内存4G 存储60G cpu 4核" | Delivered. | 学习RISC-V相关课程 |
-| 0131 | GeassCore | | 1 | [details](#SN0131) | Delivered. | 软件移植与CI测试 |
-| 0132 | zhuwei290 | | 1 | [details](#SN0132) | Delivered. | openGauss |
-| 0133 | liweiwei90 | | 1 | [details](#SN0123) | Delivered. | 软件移植与测试 |
+| 0131 | GeassCore | | 1 | [details](#sn0131) | Delivered. | 软件移植与CI测试 |
+| 0132 | zhuwei290 | | 1 | [details](#sn0132) | Delivered. | openGauss |
+| 0133 | liweiwei90 | | 1 | [details](#sn0133) | Delivered. | 软件移植与测试 |
 | 0134 | jiuyewxy | | 1 | Duo S | Delivered. | 机器人应用测试 |
 | 0135 | ailunwowo | 1 | | LicheePi 4A 16GB RAM + 128GB eMMC | Waiting. | 捐赠,归还 |
 | 0136 | shiptux | | 1 | LicheePi 4A | Delivered. | 测试 RISC-V ros |
@@ -146,17 +146,17 @@ Tracking Dashboard for RISC-V Board Applications.
 | 0140 | mengzhuo | | 1 | Visionfive2，内存4G及以上 | Delivered. | FreeBSD Go 构建集群 |
 | 0141 | wadigzxc | | 1 | LicheePi 4A   16GB Memory + 128GB eMMC | Delivered. | 学习RISC-V相关课程实现uwsgi 在riscv上的构建和测试 |
 | 0142 | Nn-akf | | 1 | OrangePi RV2 2GB RAM | Delivered. | 进行RISC-V开发板的系统性学习，并进行J129的岗位工作 |
-| 0143 | sisungo | | 1 | [details](#SN0143) | Waiting. | 想要在RISC-V Linux上测试软件，并解决问题 |
-| 0144 | westhide | | 1 | LicheePi 4A | Delivered. | [details](#SN0144) |
+| 0143 | sisungo | | 1 | [details](#sn0143) | Waiting. | 想要在RISC-V Linux上测试软件，并解决问题 |
+| 0144 | westhide | | 1 | LicheePi 4A | Delivered. | [details](#sn0144) |
 | 0145 | el-ev | | 1 | LicheePi 3A 16GB RAM 32GB eMMC | Delivered. | 跑 RVV benchmark |
-| 0146 | xianliang | | 1 | LicheePi 4A,16+128G | Delivered. | [details](#SN0146) |
+| 0146 | xianliang | | 1 | LicheePi 4A,16+128G | Delivered. | [details](#sn0146) |
 | 0147 | TraceRecursion | 1 | | LicheePi 4A + 3D打印的外壳 | Received. | 捐赠 |
 | 0148 | ziyao233 | | 1 | Avaota F1 开发板 | Delivered. | 进行 v821 SoC 主线化工作 |
-| 0149 | anic | | 1 | [details](#SN0149) | Delivered. | [details](#SN0149) |
+| 0149 | anic | | 1 | [details](#sn0149) | Delivered. | [details](#sn0149) |
 | 0150 | iexplore123 | | 1 | LicheePi 4A | Delivered. | 实际体验ruyisdk,尝试riscv平台的开发流程 |
 | 0151 | ChuanN-sudo | | 1 | CanMV K230 LPDDR4 1GB/2GB内存 | Delivered. | rtt社区实习生，拿到开发板之后进行K230的BSP主线化移植 |
 | 0152 | SeasonMay | 1 | | Lichee Pi 4A 8+32GB版本，原装包装盒，含原装风扇数据线散热片 | Received. | 捐赠 |
-| 0153 | TinyuengKwan | | 1 | [details](#SN0153) | Delivered. | [details](#SN0153) |
+| 0153 | TinyuengKwan | | 1 | [details](#sn0153) | Delivered. | [details](#sn0153) |
 | 0154 | HaneroZ | | 1 | 荔枝派4a 16G+128 | Delivered. | 跑riscv➕openEuler➕ros2，自主巡检 |
 | 0155 | JYbrucEupup | | 1 | Cannan k230 c908 | Delivered. | 学习riscv驱动开发 |
 | 0156 | aisuneko | | 1 | "LicheePi 4A (16+128) 如果没有则接受 OrangePi RV2 (8GB)" | Delivered. | 用于J167实习(及pretask等） |
@@ -164,25 +164,25 @@ Tracking Dashboard for RISC-V Board Applications.
 | 0158 | if-zero-123 | | 1 | Lichee pi 3a | Delivered. | 学习risc-v课程，想学习编译操作系统 |
 | 0159 | HNO3Miracle | | 1 | 无具体型号要求 | Delivered. | PLCT intern & student，在真实环境中开发 toolchain |
 | 0160 | ibvqeibob | | 1 | 荔枝派4a | Delivered. | 想要使用buddy编译器在RISC-V Linux开发板上 |
-| 0161 | upsetgrass | | 1 | LicheePi 4A 16GB Memory + 128GB eMMC | Delivered. | [details](#SN0161) |
-| 0162 | yuanzui_cf | | 1 | LicheePi 4A 16GB RAM + 128GB eMMC | Delivered. | [details](#SN0162) |
-| 0163 | GoldBro233 | | 1 | LicheePi 4A 16GB Memory + 128GB eMMC | Delivered. | [details](#SN0163) |
+| 0161 | upsetgrass | | 1 | LicheePi 4A 16GB Memory + 128GB eMMC | Delivered. | [details](#sn0161) |
+| 0162 | yuanzui_cf | | 1 | LicheePi 4A 16GB RAM + 128GB eMMC | Delivered. | [details](#sn0162) |
+| 0163 | GoldBro233 | | 1 | LicheePi 4A 16GB Memory + 128GB eMMC | Delivered. | [details](#sn0163) |
 | 0164 | lxr2010 | 1 | | MilkV Duo 256M SG2002 | Received. | 归还开发板 |
 | 0165 | tangjing2021 | | 1 | LicheePi 4A 16GB Memory + 128GB eMMC | Delivered. | 学习linux、启动RISC-V Linux |
 | 0166 | Puqns67 | 1 | | "Sipeed LicheePi 4A 16GB Memory 128GB eMMC; StarFive VisionFive 2 8GB Memory，带散热片" | Received. | 捐赠 |
 | 0167 | XingHE-YX | | 1 | 荔枝派 4A 16GB 内存 + 128GB eMMC | Delivered. | 想进行RISC-V 体系结构学习以及嵌入式裸机与 OS 开发 |
-| 0168 | mengzhuo | 1 | | [details](#SN0168) | Received. | 捐赠 |
-| 0169 | Goldbro233 | | 1 | LicheePi 4A 16GB Memory + 128GB eMMC | Duplicate. | see #SN0163 |
+| 0168 | mengzhuo | 1 | | [details](#sn0168) | Received. | 捐赠 |
+| 0169 | Goldbro233 | | 1 | LicheePi 4A 16GB Memory + 128GB eMMC | Duplicate. | see [#SN0163](#sn0163) · [details](#sn0169) |
 | 0170 | wuandx | | 1 | "CanMV K230 Suite w/ 13.3 TFT/LCD （如果可以希望配套屏幕）" | Delivered. | 学习RISC-V，用于今年8月初的电赛使用 |
 | 0171 | sss-1227 | | 1 | CanMV K230 Suite w/ 13.3 TFT/LCD （如果可以希望配套屏幕） | Delivered. | 学习RISC-V，用于今年8月初的电赛使用 |
 | 0172 | "10000000022000" | | 1 | CanMV K230 Suite w/13.3 TFT /LCD(如果可以希望配套屏幕） | Delivered. | 学习RISC_V,用于今年8月初电赛使用 |
 | 0173 | Ark-debug3000 | | 1 | CanMV K230 Suite w/ 13.3 TFT/LCD （如果可以希望配套屏幕） | Delivered. | 学习RISC-V，用于今年8月初的电赛使用 |
 | 0174 | mbp-1 | | 1 | CanMV K230 Suite w/ 13.3 TFT/LCD （如果可以希望配套屏幕） | Delivered. | 学习RISC-V，用于今年8月初的电赛使用 |
 | 0175 | KimmyXYC | | 1 | 不是很清楚，能运行 openRuyi 的桌面端就行 | Delivered. | openRuyi 打包实习生，希望在原生 RISCV 设备上安装 openRuyi 系统进行软件包测试 |
-| 0176 | Tinsiag | | 1 | "1250 LicheePi 4A 16GB RAM + 128GB eMMC" | Delivered. | [details](#SN0176) |
-| 0177 | waterrr1389 | | 1 | VisionFive 2，4G内存 | Delivered. | [details](#SN0177) |
+| 0176 | Tinsiag | | 1 | "1250 LicheePi 4A 16GB RAM + 128GB eMMC" | Delivered. | [details](#sn0176) |
+| 0177 | waterrr1389 | | 1 | VisionFive 2，4G内存 | Delivered. | [details](#sn0177) |
 | 0178 | wuandx，sss-1227， mbp-1， Ark-debug3000， 10000000022000 | 1 | | 01科技k230 4块，13.3TFT/LCD屏幕 2块 | Received. | 捐赠 |
-| 0179 | "13584452567" | | 1 |  | Waiting. | [details](#SN0179) |
+| 0179 | "13584452567" | | 1 |  | Waiting. | [details](#sn0179) |
 | 0180 | 01xjh01 | | 1 | 荔枝派4A | Delivered. | 作为一个linux系统进行学习与开发 |
 | 0181 | WangDong0 | | 1 | "LicheePi 4A 16GB Memory + 128GB eMMC" | Delivered. | 我对高性能的risc-v板子十分感兴趣，想要加以学习并尝试用于一些项目 |
 | 0182 | 甜甜 | | 1 | 荔枝派4A，16GB内存+128GB eMMC | Delivered. | 作为一个linux系统进行开发 |
@@ -194,17 +194,17 @@ Tracking Dashboard for RISC-V Board Applications.
 | 0188 | remukisama | | 1 | CanMV K230 | Delivered. | 学习RISC-V相关课程并进行相关开发 |
 | 0189 | RAB123QQ | | 1 | 荔枝派4a 16➕128 | Delivered. | 学习riscv，运行一些slam算法，yolo |
 | 0190 | yugod | | 1 | LicheePi4A 16-128G | Delivered. | 部署轻量AI模型，做推理原型验证 |
-| 0191 | zhaixing-ch | | 1 | LicheePi 4A | Delivered. | [details](#SN0191) |
+| 0191 | zhaixing-ch | | 1 | LicheePi 4A | Delivered. | [details](#sn0191) |
 | 0192 | LiuLoseG | | 1 | 荔枝派4A 16G+128G | Delivered. | 学习和开发相关的软件 |
 | 0193 | ZombieFly | | 1 | "LicheePi 4A，16GB Memory + 128GB eMMC" | Delivered. | 最近在使用RKNN，但RK的u终究也是ARM，想体验一下RV配合npu在移动手持设备上的使用效果 |
-| 0194 | lishuaibo-hnu | | 1 | [details](#SN0194) | Delivered. | [details](#SN0194) |
-| 0195 | WangDong0 | | 1 | "LicheePi 4A | 16GB RAM + 128GB eMMC" | Duplicate.  0181 | 用于学习与竞赛 |
+| 0194 | lishuaibo-hnu | | 1 | [details](#sn0194) | Delivered. | [details](#sn0194) |
+| 0195 | WangDong0 | | 1 | "LicheePi 4A \| 16GB RAM + 128GB eMMC" | Duplicate.  0181 | 用于学习与竞赛 |
 | 0196 | candou-bot | | 1 | 荔枝派4a，16+128G | Delivered. | 系统学习linux，并尝试将esp32客户端项目移植进linux，进行兼容测试 |
-| 0197 | HNO3Miracle | 1 | | 荔枝派 3A | Received. | 捐赠 | |
-| 0198 | NanamiKite | | 1 | CanMV K230 | Waiting. | linux内核设备适配 | |
-| 0199 | 罗涛 | | 1 | 荔枝派4a 128G | Waiting. | [details](#SN0199) | |
-| 0200 | ll12136 | | 1 | CanMV K230  | Waiting. | [details](#SN0200) | |
-| 0201 | Trylaney | | 1 | 荔枝派4A（Sipeed LicheePi 4A），16GB RAM＋128GB eMMC | Waiting. | [details](#SN0201) | |
+| 0197 | HNO3Miracle | 1 | | 荔枝派 3A | Received. | 捐赠 |
+| 0198 | NanamiKite | | 1 | CanMV K230 | Waiting. | linux内核设备适配 |
+| 0199 | 罗涛 | | 1 | 荔枝派4a 128G | Waiting. | [details](#sn0199) |
+| 0200 | ll12136 | | 1 | CanMV K230  | Waiting. | [details](#sn0200) |
+| 0201 | Trylaney | | 1 | 荔枝派4A（Sipeed LicheePi 4A），16GB RAM＋128GB eMMC | Waiting. | [details](#sn0201) |
 
 ## Extra Notes
 
